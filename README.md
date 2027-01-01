@@ -8,7 +8,7 @@
 
 ## 🎥 Vidéo de démonstration
 
-**Lien de la vidéo :** [À ajouter — YouTube non répertoriée ou Google Drive]
+**Lien de la vidéo :** https://drive.google.com/drive/folders/1z-CJtd0o-VFZYQS3ZNaD4VAVYHwp_htD?usp=sharing
 
 La vidéo présente le déploiement de la stack, le fonctionnement du cluster, les tests de disponibilité, les mises à jour, le rollback et les mécanismes de sécurité.
 
